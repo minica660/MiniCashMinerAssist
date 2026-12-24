@@ -1,0 +1,6 @@
+#採掘者のアシスト機能
+night_vision : true
+Durability_value : true
+elytra : true
+
+disable-world: []
