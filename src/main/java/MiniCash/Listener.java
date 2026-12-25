@@ -4,10 +4,7 @@ import net.kyori.adventure.key.Key;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.NamedTextColor;
 import net.kyori.adventure.text.format.TextDecoration;
-import org.bukkit.Bukkit;
-import org.bukkit.Material;
-import org.bukkit.OfflinePlayer;
-import org.bukkit.Sound;
+import org.bukkit.*;
 import org.bukkit.block.Block;
 import org.bukkit.configuration.file.FileConfiguration;
 import org.bukkit.configuration.file.YamlConfiguration;
@@ -295,6 +292,10 @@ public class Listener implements org.bukkit.event.Listener {
         }
 
         if (isDisableWorld(player.getWorld().getName())){
+            return;
+        }
+
+        if (player.getGameMode() == GameMode.SPECTATOR){
             return;
         }
 
