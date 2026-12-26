@@ -113,6 +113,10 @@ public class Model {
                         return;
                     }
 
+                    if (!player.hasPermission("mshigenassist.assist.night")){
+                        return;
+                    }
+
                     player.addPotionEffect(new PotionEffect(PotionEffectType.NIGHT_VISION, 1000, 1, false, false));
 
                 }

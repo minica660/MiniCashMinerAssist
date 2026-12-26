@@ -299,6 +299,10 @@ public class Listener implements org.bukkit.event.Listener {
             return;
         }
 
+        if (!player.hasPermission("mshigenassist.assist.elytra")){
+            return;
+        }
+
         if(playerConfig.getBoolean("elytra")){
 
             if (player.hasMetadata("minicash_shigen_assist_cooldownd")){
@@ -412,6 +416,10 @@ public class Listener implements org.bukkit.event.Listener {
         }
 
         if (!model.getCheckDurability().contains(player.getUniqueId())) {
+            return;
+        }
+
+        if (!player.hasPermission("mshigenassist.assist.durability")){
             return;
         }
 
