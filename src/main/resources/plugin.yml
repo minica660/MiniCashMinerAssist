@@ -1,18 +1,18 @@
 name: MShigenAssit
-version: '1.3'
+version: '1.3.2'
 main: MiniCash.MiniCashShigenAssist
 api-version: '1.21'
 description: 採掘、探索で役に立つ機能を提供してくれるプラグイン
 author: MiniCash
-commands:
-  minerassist:
-    usage: "/minerassist"
-    description: §cMinerassistプラグインのメインコマンド
-    default: op
-
-    permission: mshigenassist.commands.assist
-  assist:
-    usage: "/assist"
-    desctiption: §c採掘勢の助けになる機能を提供します
-    default: op
-    permission: mshigenassist.commands.assist
+#commands:
+#  minerassist:
+#    usage: "/minerassist"
+#    description: §cMinerassistプラグインのメインコマンド
+#    default: op
+#
+#    permission: mshigenassist.commands.assist
+#  assist:
+#    usage: "/assist"
+#    desctiption: §c採掘勢の助けになる機能を提供します
+#    default: op
+#    permission: mshigenassist.commands.assist
